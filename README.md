@@ -7,7 +7,7 @@ I'm an iOS engineer with 4+ years of experience. I worked on money-transfer flow
 
 ## 🔭 What I'm working on
 
-- **mevzuat-rag-eval**: a RAG assistant over Turkish legislation that cites its sources, plus an eval harness that measures what each technique (hybrid search, reranker, prompt version, model) actually adds. Dense retrieval baseline: Recall@5 0.97 on a 40-question golden set. Next: BM25 + RRF, reranker, citation checks, an MCP server. *(Python, Qdrant, Ollama, bge-m3)*
+- **[mevzuat-rag-eval](https://github.com/CemTitor/mevzuat-rag-eval)**: a RAG assistant over Turkish legislation that cites its sources, plus an eval harness that measures what each technique (hybrid search, reranker, prompt version, model) actually adds. Dense retrieval baseline: Recall@5 0.97 on a 40-question golden set. Next: BM25 + RRF, reranker, citation checks, an MCP server. *(Python, Qdrant, Ollama, bge-m3)*
 - **DentWise**: an iOS dental appointment app with patient and dentist roles (SwiftUI, MVVM, Firebase, StoreKit 2, Sign in with Apple/Google, TR/EN localization), in App Store review.
 
 ## 💼 Background
