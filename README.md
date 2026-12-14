@@ -41,10 +41,10 @@ I write about what I learn on [Medium](https://medium.com/@cemyilmaz463).
 
 ## 🛠️ Tech
 
-- **iOS:** Swift, SwiftUI, UIKit, Concurrency, MVVM, SPM, CoreLocation, Instruments, Xcode Cloud, unit and snapshot tests
-- **AI engineering:** Claude / Claude Code, RAG, embeddings, vector DB, hybrid search, reranking, evals, LLMOps, AI agents, agent orchestration, MCP, tool calling, context management, OpenAI API, Qdrant, Ollama
-- **Backend:** REST, Python, TypeScript, Node.js, .NET Core, SQL, PostgreSQL, Firebase
-- **DevOps and CI/CD:** Docker, Kubernetes, Fastlane, Jenkins, GitHub Actions, Elasticsearch, Firebase Crashlytics, Remote Config
+- **AI Engineering:** LLMs, RAG pipelines, chunking strategies, embeddings, hybrid search, reranking, evals with Recall@k, MRR and LLM-as-a-judge, AI agents, MCP, tool/function calling, context management, Claude / Claude Code, Ollama, Vector DB
+- **Backend:** REST, Python, FastAPI, TypeScript, Node.js, SQL, PostgreSQL, Firebase
+- **DevOps and CI/CD:** Docker, Docker Compose, Kubernetes, Fastlane, Jenkins, GitHub Actions, Git, App Store Connect, Elasticsearch, Firebase Crashlytics, Remote Config
+- **iOS / Mobile:** Swift, SwiftUI, UIKit, Concurrency, MVVM, VIPER, SPM, CoreLocation, Instruments, Xcode Cloud, Flutter, Unit Tests
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
