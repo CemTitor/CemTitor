@@ -7,7 +7,7 @@ I'm an iOS engineer with 4+ years of experience. I worked on money-transfer flow
 
 ## 🔭 What I'm working on
 
-- **[mevzuat-rag-eval](https://github.com/CemTitor/mevzuat-rag-eval)**: a RAG assistant over Turkish legislation that cites its sources, plus an eval harness that measures what each technique (hybrid search, reranker, prompt version, model) actually adds. Dense retrieval baseline: Recall@5 0.97 on a 40-question golden set. Next: BM25 + RRF, reranker, citation checks, an MCP server. *(Python, Qdrant, Ollama, bge-m3)*
+- **[turkish-legal-rag-eval](https://github.com/CemTitor/turkish-legal-rag-eval)** ([live demo](https://turkish-legal-rag.streamlit.app)): a citation-grounded RAG over Turkish law, measured on a 100-question golden set built from real Q&A sources. **0.93 faithfulness and 0.83 citation precision** (LLM-as-a-judge, checked against a second judge); a cross-encoder reranker lifts Recall@5 from 0.925 to **0.985**. Splitting retrieval failures from generation failures showed that **88%** of wrong answers had the right article in context: the bottleneck is the 7B model, not search. Hybrid search (BM25 + RRF) did *not* beat dense here (colloquial questions vs formal legal text), and TÜBİTAK BİLGEM's Turkish Bilge-embedding-1B beat bge-m3 at Recall@1. Also: an MCP agent with tool calling (8/8 correct tool choice) and a CI regression gate. *(Python, Qdrant, Ollama, FastAPI, TypeScript MCP, Streamlit, Docker)*
 - **DentWise**: an iOS dental appointment app with patient and dentist roles (SwiftUI, MVVM, Firebase, StoreKit 2, Sign in with Apple/Google, TR/EN localization), in App Store review.
 
 ## 💼 Background
