@@ -41,7 +41,7 @@ I write about what I learn on [Medium](https://medium.com/@cemyilmaz463).
 
 ## 🛠️ Tech
 
-- **AI Engineering:** LLMs, RAG pipelines, chunking strategies, embeddings, hybrid search, reranking, evals with Recall@k, MRR and LLM-as-a-judge, AI agents, MCP, tool/function calling, context management, Claude / Claude Code, Ollama, Vector DB
+- **AI Engineering:** LLMs, RAG pipelines, chunking strategies, embeddings, hybrid search, reranking, evals with Recall@k, MRR and LLM-as-a-judge, AI agents, MCP, tool/function calling, context management, Claude / Claude Code, GitHub Copilot, Ollama, Vector DB
 - **Backend:** REST, Python, FastAPI, TypeScript, Node.js, SQL, PostgreSQL, Firebase
 - **DevOps and CI/CD:** Docker, Docker Compose, Kubernetes, Fastlane, Jenkins, GitHub Actions, Git, App Store Connect, Elasticsearch, Firebase Crashlytics, Remote Config
 - **iOS / Mobile:** Swift, SwiftUI, UIKit, Concurrency, MVVM, VIPER, SPM, CoreLocation, Instruments, Xcode Cloud, Flutter, Unit Tests
